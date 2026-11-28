@@ -126,7 +126,7 @@ function Navbar() {
       }
     : {
         team: 'Team',
-        work: 'Work',
+        work: 'Works',
         contact: 'Contact',
         chat: 'Talk to AI',
         back: 'Back to portfolio',
